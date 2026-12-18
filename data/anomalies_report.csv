@@ -1,0 +1,76 @@
+anomaly_type,source_system,record_id,expected_amount,actual_amount,discrepancy_amount,details
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10031,935.75,868.82,66.93,Channel: Direct | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10033,609.62,569.86,39.76,Channel: Direct | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10034,1444.64,1416.74,27.9,Channel: Booking | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10035,706.28,563.61,142.67,Channel: Booking | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10036,894.12,759.57,134.55,Channel: Expedia | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10037,201.65,149.69,51.96,Channel: Direct | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10038,511.58,423.99,87.59,Channel: Direct | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10039,713.4,574.7,138.7,Channel: Direct | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10041,231.52,118.99,112.53,Channel: Direct | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10042,936.51,798.83,137.68,Channel: Expedia | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10044,1109.31,960.34,148.97,Channel: Expedia | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10045,534.99,503.62,31.37,Channel: Direct | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10047,913.56,888.23,25.33,Channel: Expedia | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10050,671.7,553.22,118.48,Channel: Expedia | Variance exceeds $0.01 tolerance
+AMOUNT_DISCREPANCY,PMS vs Finance,BKG-10054,343.7,267.82,75.88,Channel: Direct | Variance exceeds $0.01 tolerance
+CANCELLED_BUT_POSTED,Finance,BKG-10014,0.0,924.3,924.3,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10016,0.0,760.2,760.2,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10020,0.0,1026.65,1026.65,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10040,0.0,562.38,562.38,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10049,0.0,736.5,736.5,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10051,0.0,853.42,853.42,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10096,0.0,916.9,916.9,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10109,0.0,518.18,518.18,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10119,0.0,985.65,985.65,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10121,0.0,551.26,551.26,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10144,0.0,516.32,516.32,Booking is Cancelled in PMS but payment remains posted in ledger
+CANCELLED_BUT_POSTED,Finance,BKG-10156,0.0,373.92,373.92,Booking is Cancelled in PMS but payment remains posted in ledger
+DUPLICATE_BOOKING,PMS,BKG-10001,358.08,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10002,172.07,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10003,1240.7,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10004,1262.4,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10005,183.92,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10006,354.83,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10009,192.93,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10010,1192.7,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10011,556.32,,0.0,Duplicate booking_id appears 2 times in raw export
+DUPLICATE_BOOKING,PMS,BKG-10012,670.28,,0.0,Duplicate booking_id appears 2 times in raw export
+MISSING_REQUIRED_FIELD,PMS,BKG-10055,1229.25,,0.0,Missing field(s): nightly_rate
+MISSING_REQUIRED_FIELD,PMS,BKG-10056,202.57,,0.0,Missing field(s): nightly_rate
+MISSING_REQUIRED_FIELD,PMS,BKG-10058,360.34,,0.0,Missing field(s): nightly_rate
+MISSING_REQUIRED_FIELD,PMS,BKG-10059,490.96,,0.0,Missing field(s): nightly_rate
+MISSING_REQUIRED_FIELD,PMS,BKG-10060,262.55,,0.0,Missing field(s): nightly_rate
+MISSING_REQUIRED_FIELD,PMS,BKG-10061,877.9,,0.0,Missing field(s): nightly_rate
+MISSING_REQUIRED_FIELD,PMS,BKG-10062,1017.2,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10063,969.99,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10064,312.09,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10065,925.29,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10067,518.98,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10068,688.7,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10069,703.2,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10072,1333.44,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10073,609.45,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10074,247.91,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10075,814.28,,0.0,Missing field(s): channel
+MISSING_REQUIRED_FIELD,PMS,BKG-10076,545.25,,0.0,Missing field(s): channel
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30001,165.59,,165.59,POS order references non-existent booking_id: BKG-99901
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30002,170.65,,170.65,POS order references non-existent booking_id: BKG-99902
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30003,96.42,,96.42,POS order references non-existent booking_id: BKG-99903
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30004,54.9,,54.9,POS order references non-existent booking_id: BKG-99904
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30005,189.7,,189.7,POS order references non-existent booking_id: BKG-99905
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30006,97.39,,97.39,POS order references non-existent booking_id: BKG-99906
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30007,30.11,,30.11,POS order references non-existent booking_id: BKG-99907
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30008,98.22,,98.22,POS order references non-existent booking_id: BKG-99908
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30009,125.43,,125.43,POS order references non-existent booking_id: BKG-99909
+ORPHAN_POS_BOOKING,POS -> PMS,POS-30010,60.19,,60.19,POS order references non-existent booking_id: BKG-99910
+UNPOSTED_STAY,PMS -> Finance,BKG-10013,395.64,0.0,395.64,Guest checked out (2026-10-04) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10019,348.47,0.0,348.47,Guest checked out (2026-11-19) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10022,174.08,0.0,174.08,Guest checked out (2026-11-27) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10023,1412.8,0.0,1412.8,Guest checked out (2026-10-05) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10024,830.36,0.0,830.36,Guest checked out (2026-11-25) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10025,935.24,0.0,935.24,Guest checked out (2026-11-24) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10026,173.56,0.0,173.56,Guest checked out (2026-10-14) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10027,1546.3,0.0,1546.3,Guest checked out (2026-09-29) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10029,735.0,0.0,735.0,Guest checked out (2026-12-12) with no matching PMS ledger entry
+UNPOSTED_STAY,PMS -> Finance,BKG-10030,230.91,0.0,230.91,Guest checked out (2026-12-07) with no matching PMS ledger entry
